@@ -1,0 +1,13 @@
+{
+  "commit": {
+    "commit": "8fff853247c545771ea4c531c29ea97d7cc3eb84",
+    "author": "Scott Chamberlain <sckott@fastmail.com>",
+    "time": "2027-01-02T06:52:56Z",
+    "files": 13,
+    "merge": false,
+    "message": "rerecord vcr cassettes\n"
+  },
+  "repo": "https://github.com/ropensci/pangaear",
+  "pkg": "pangaear",
+  "time": "2027-01-02T07:59:48Z"
+}
